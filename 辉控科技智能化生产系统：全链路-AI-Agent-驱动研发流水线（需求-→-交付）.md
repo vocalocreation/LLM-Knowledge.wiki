@@ -23,5 +23,7 @@ PC 端闭环后，以相同多 Agent Pipeline推进移动端；完成系统落�
 
 ## 技能
 后端：Spring Boot、MyBatis等
+
 前端：Vue3、Axios等
+
 数据库：SQL 编写、MySQL 库表设计等
